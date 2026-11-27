@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1795592952 source:c:\users\hp\documents\im\audit password\comptage de chemins\comptage de chemins\main.c
+	<stdio.h>
+	"chemins.h"
+
+1795426009 c:\users\hp\documents\im\audit password\comptage de chemins\comptage de chemins\chemins.h
+	<stdio.h>
+
+1795592873 source:c:\users\hp\documents\im\audit password\comptage de chemins\comptage de chemins\parse_grille.c
+	"chemins.h"
+	<stdio.h>
+
+1795593650 source:c:\users\hp\documents\im\audit password\comptage de chemins\comptage de chemins\compter_chemins.c
+	"chemins.h"
+
